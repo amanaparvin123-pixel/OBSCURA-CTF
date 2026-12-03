@@ -48,9 +48,6 @@ The project combines web application development, Linux system administration, n
 - Recognizing the importance of least privilege
 - Understanding secure file handling
 
-## Screenshots
-
-Project screenshots will be added here.
 
 ## Ethical Use
 
